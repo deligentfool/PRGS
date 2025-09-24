@@ -1,0 +1,12 @@
+data_name: "point_mass-stitch-easy"
+env_name: "stitch"
+max_ep_len: 400
+env_targets: [300, 200, 100]
+scale: 20
+delayed_reward: False
+pct_traj: 1.0
+K: 20
+batch_size: 64
+return_scale: [0., 300.]
+reward_scale: [0., 1.]
+didactic: True

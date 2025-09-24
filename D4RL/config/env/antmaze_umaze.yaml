@@ -1,0 +1,11 @@
+data_name: "antmaze-umaze-v0"
+env_name: "antmaze-umaze-v0"
+max_ep_len: 999
+env_targets: [1., 0.9, 0.8, 0.7, 0.6, 0.5, 0.3]
+scale: 1.0
+delayed_reward: False
+pct_traj: 1.0
+K: 20
+batch_size: 64
+return_scale: [0., 1.]
+reward_scale: [0., 1.]

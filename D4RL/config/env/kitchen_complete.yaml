@@ -1,0 +1,11 @@
+data_name: "kitchen-complete-v0"
+env_name: "kitchen-complete-v0"
+max_ep_len: 1000
+env_targets: [500, 250]
+scale: 100.
+delayed_reward: False
+pct_traj: 1.0
+K: 20
+batch_size: 64
+return_scale: [304.0, 355.0]
+reward_scale: [0.0, 4.0]

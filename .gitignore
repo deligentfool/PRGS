@@ -1,0 +1,6 @@
+__pycache__/
+.vscode
+log/
+model/
+data/
+analysis_outputs/

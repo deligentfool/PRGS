@@ -1,0 +1,29 @@
+env_name: "AuctionNet"
+dataset_path: "./data/trajectory/training_data_rlData_folder/training_data_all.pkl"
+dataset_path_small: "./data/trajectory/training_data_rlData_folder/training_data_small.pkl"
+max_ep_len: 96
+env_targets: [1., 0.8, 0.6, 0.4, 0.2]
+scale: 2000
+delayed_reward: False
+pct_traj: 1.0
+K: 20
+batch_size: 64
+return_scale: [0., 1.]
+reward_scale: [0., 1.]
+state_dim: 16
+act_dim: 1
+normalize_dict_path: "./data/normalize_dict.pkl"
+test_csv_list:
+  - "./data/traffic/period-7.csv"
+  - "./data/traffic/period-8.csv"
+  - "./data/traffic/period-9.csv"
+  - "./data/traffic/period-10.csv"
+test_csv_list_small:
+  - "./data/data_test/period-14.csv"
+  - "./data/data_test/period-15.csv"
+  - "./data/data_test/period-16.csv"
+  - "./data/data_test/period-17.csv"
+  - "./data/data_test/period-18.csv"
+  - "./data/data_test/period-19.csv"
+  - "./data/data_test/period-20.csv"
+num_eval_episodes: 1
